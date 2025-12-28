@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mein Passwort Checker</title>
+      <style>
+            h1 {
+                font-family: sans-serif;
+                color: #2f015d;
+                text-transform: uppercase;
+                letter-spacing: 3px;
+                padding: 100px;
+
+
+            }
+            body {
+                margin: 0;
+                min-height: 100vh;
+
+                font-family: Arial, Helvetica, sans-serif;
+                text-align: center;
+
+                background: linear-gradient(
+                    to bottom,
+                    #6889FF 0%,
+                    #9B7CFF 100%
+
+                );
+            }
+            input {
+                padding: 15px;
+                font-size: 18px;
+                border-radius: 20px;
+                border: 2px solid blueviolet;
+                margin-top: 50px;
+            }
+
+            button {
+                padding: 10px 20px;
+                font-size: 16px;
+                border: none;
+                border-radius: 20px;
+                cursor: pointer;
+                margin: 10px;
+                color: purple;
+            }
+            
+            #btnCheck {
+                background-color: #EBD7FF;
+                font-weight: bold;
+            }
+
+            #btnReset {
+                background-color: #EBD7FF;
+                font-weight: bold;
+            }
+
+            #thermometer {
+                font-size:  30px;
+                margin-top: 30px;
+                margin-bottom: 10px;
+                height: 100px;
+            }
+
+            #ausgabeText {
+                font-size: 24px;
+                color: white;
+                font-weight: bold;
+                text-shadow: 1px 1px 2 px black;
+            }
+
+
+        </style>
+</head>
+<body >
+    <h1>
+        Halloooo!! Lass uns testen,ob dein Passwort ein echter Bodyguard ist 🔐
+    </h1>
+
+    <p > 
+        Tippe hier dein supergeheimes Passwort ein(1234 ist kein gute Idee 🕵️‍♀️) <br><br>
+        <input 
+    
+         type="password" id = "meinPasswort"
+         placeholder="Geheimcode hier....">
+
+         <br><br>
+         <button id="btnCheck">Prüfen </button>
+         <button id="btnReset">Reset </button>
+    </p>
+
+
+         <br><br>
+    <div id = "thermometer"></div>
+
+    <p id ="ausgabeText"></p>
+
+<script src="PasswortEingabe.js"></script>
+</body>
+</html>
